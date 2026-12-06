@@ -1,0 +1,603 @@
+{
+  "@context": [
+    "https://w3id.org/ro/crate/1.3/context",
+    {
+      "bioschemas": "https://bioschemas.org/"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "./"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Lamium purpureum genome note provenance pilot",
+      "description": "Pilot companion metadata for the Lamium purpureum draft genome note. Records the individual specimen, tissue BioSamples, library preparation and sequencing runs. Assembly inputs refer to the workflow described in the manuscript. RNA sequencing is associated data.",
+      "datePublished": "2026-12-06",
+      "license": "Review copy. Terms for public reuse are pending.",
+      "about": {
+        "@id": "#genome-note"
+      },
+      "mainEntity": [
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659665.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659645.2"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659665.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659645.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800552"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800553"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802689"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802690"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802691"
+        }
+      ]
+    },
+    {
+      "@id": "#genome-note",
+      "@type": "ScholarlyArticle",
+      "name": "The genome sequence of red dead-nettle, Lamium purpureum L. (Lamiales: Lamiaceae)",
+      "description": "Genome-note manuscript used in the pilot.",
+      "about": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143029"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659665.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659645.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800552"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800553"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802689"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802690"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802691"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://identifiers.org/bioproject:PRJEB81017"
+      }
+    },
+    {
+      "@id": "https://identifiers.org/bioproject:PRJEB81017",
+      "@type": "Project",
+      "name": "Lamium purpureum BioProject",
+      "identifier": "PRJEB81017"
+    },
+    {
+      "@id": "#specimen-tolid",
+      "@type": "PropertyValue",
+      "propertyID": "ToLID",
+      "value": "daLamPurp1"
+    },
+    {
+      "@id": "#specimen-identifier",
+      "@type": "PropertyValue",
+      "propertyID": "Specimen ID",
+      "value": "KDTOL10138"
+    },
+    {
+      "@id": "https://identifiers.org/biosample:SAMEA9143029",
+      "@type": "bioschemas:BioSample",
+      "name": "Source individual daLamPurp1",
+      "identifier": [
+        "SAMEA9143029",
+        {
+          "@id": "#specimen-tolid"
+        },
+        {
+          "@id": "#specimen-identifier"
+        }
+      ],
+      "description": "Individual specimen from which the sequenced tissues were taken."
+    },
+    {
+      "@id": "https://identifiers.org/biosample:SAMEA9143676",
+      "@type": "bioschemas:BioSample",
+      "name": "Leaf tissue SAMEA9143676",
+      "identifier": "SAMEA9143676",
+      "description": "Leaf tissue from specimen daLamPurp1."
+    },
+    {
+      "@id": "#sampling-SAMEA9143676",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sampling of leaf tissue",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143029"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143676"
+        }
+      ]
+    },
+    {
+      "@id": "https://identifiers.org/biosample:SAMEA9143677",
+      "@type": "bioschemas:BioSample",
+      "name": "Leaf tissue SAMEA9143677",
+      "identifier": "SAMEA9143677",
+      "description": "Leaf tissue from specimen daLamPurp1."
+    },
+    {
+      "@id": "#sampling-SAMEA9143677",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sampling of leaf tissue",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143029"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143677"
+        }
+      ]
+    },
+    {
+      "@id": "https://identifiers.org/biosample:SAMEA9143672",
+      "@type": "bioschemas:BioSample",
+      "name": "Flower tissue SAMEA9143672",
+      "identifier": "SAMEA9143672",
+      "description": "Flower tissue from specimen daLamPurp1."
+    },
+    {
+      "@id": "#sampling-SAMEA9143672",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sampling of flower tissue",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143029"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143672"
+        }
+      ]
+    },
+    {
+      "@id": "#library-DN831625H-B1",
+      "@type": "bioschemas:BioSample",
+      "name": "PacBio HiFi library DN831625H-B1",
+      "identifier": "DN831625H-B1"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.sra:ERR13800552",
+      "@type": "Dataset",
+      "name": "PacBio HiFi sequencing run ERR13800552",
+      "identifier": "ERR13800552",
+      "description": "Reads deposited for PacBio HiFi sequencing run ERR13800552."
+    },
+    {
+      "@id": "https://doi.org/10.17504/protocols.io.n2bvj3n1xlk5/v1",
+      "@type": "bioschemas:LabProtocol",
+      "name": "automated plant MagAttract v1 protocol"
+    },
+    {
+      "@id": "#extract-ERR13800552",
+      "@type": "bioschemas:BioSample",
+      "name": "DNA extract for library DN831625H-B1"
+    },
+    {
+      "@id": "#extraction-ERR13800552",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "DNA extraction for DN831625H-B1",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143677"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#extract-ERR13800552"
+        }
+      ],
+      "instrument": {
+        "@id": "https://doi.org/10.17504/protocols.io.n2bvj3n1xlk5/v1"
+      }
+    },
+    {
+      "@id": "#library-preparation-ERR13800552",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Preparation of library DN831625H-B1",
+      "object": [
+        {
+          "@id": "#extract-ERR13800552"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#library-DN831625H-B1"
+        }
+      ]
+    },
+    {
+      "@id": "#sequencing-ERR13800552",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sequencing of library DN831625H-B1",
+      "object": [
+        {
+          "@id": "#library-DN831625H-B1"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800552"
+        }
+      ]
+    },
+    {
+      "@id": "#library-DTOL13653270",
+      "@type": "bioschemas:BioSample",
+      "name": "PacBio HiFi library DTOL13653270",
+      "identifier": "DTOL13653270"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.sra:ERR13800553",
+      "@type": "Dataset",
+      "name": "PacBio HiFi sequencing run ERR13800553",
+      "identifier": "ERR13800553",
+      "description": "Reads deposited for PacBio HiFi sequencing run ERR13800553."
+    },
+    {
+      "@id": "https://doi.org/10.17504/protocols.io.3byl4qq4zvo5/v1",
+      "@type": "bioschemas:LabProtocol",
+      "name": "plant organic extraction protocol"
+    },
+    {
+      "@id": "#extract-ERR13800553",
+      "@type": "bioschemas:BioSample",
+      "name": "DNA extract for library DTOL13653270"
+    },
+    {
+      "@id": "#extraction-ERR13800553",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "DNA extraction for DTOL13653270",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143676"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#extract-ERR13800553"
+        }
+      ],
+      "instrument": {
+        "@id": "https://doi.org/10.17504/protocols.io.3byl4qq4zvo5/v1"
+      }
+    },
+    {
+      "@id": "#library-preparation-ERR13800553",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Preparation of library DTOL13653270",
+      "object": [
+        {
+          "@id": "#extract-ERR13800553"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#library-DTOL13653270"
+        }
+      ]
+    },
+    {
+      "@id": "#sequencing-ERR13800553",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sequencing of library DTOL13653270",
+      "object": [
+        {
+          "@id": "#library-DTOL13653270"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800553"
+        }
+      ]
+    },
+    {
+      "@id": "#library-SQPP-23541-A:E5",
+      "@type": "bioschemas:BioSample",
+      "name": "Hi-C library SQPP-23541-A:E5",
+      "identifier": "SQPP-23541-A:E5"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.sra:ERR13802689",
+      "@type": "Dataset",
+      "name": "Hi-C sequencing run ERR13802689",
+      "identifier": "ERR13802689",
+      "description": "Reads deposited for Hi-C sequencing run ERR13802689."
+    },
+    {
+      "@id": "#library-preparation-ERR13802689",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Hi-C library preparation with Arima-HiC v2",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143672"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#library-SQPP-23541-A:E5"
+        }
+      ]
+    },
+    {
+      "@id": "#sequencing-ERR13802689",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sequencing of library SQPP-23541-A:E5",
+      "object": [
+        {
+          "@id": "#library-SQPP-23541-A:E5"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802689"
+        }
+      ]
+    },
+    {
+      "@id": "#library-SQPP-24109-P:F1",
+      "@type": "bioschemas:BioSample",
+      "name": "Hi-C library SQPP-24109-P:F1",
+      "identifier": "SQPP-24109-P:F1"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.sra:ERR13802690",
+      "@type": "Dataset",
+      "name": "Hi-C sequencing run ERR13802690",
+      "identifier": "ERR13802690",
+      "description": "Reads deposited for Hi-C sequencing run ERR13802690."
+    },
+    {
+      "@id": "#library-preparation-ERR13802690",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Hi-C library preparation with Arima-HiC v2",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143676"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#library-SQPP-24109-P:F1"
+        }
+      ]
+    },
+    {
+      "@id": "#sequencing-ERR13802690",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sequencing of library SQPP-24109-P:F1",
+      "object": [
+        {
+          "@id": "#library-SQPP-24109-P:F1"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802690"
+        }
+      ]
+    },
+    {
+      "@id": "#library-SQPP-6202-V:F5",
+      "@type": "bioschemas:BioSample",
+      "name": "RNA-seq library SQPP-6202-V:F5",
+      "identifier": "SQPP-6202-V:F5"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.sra:ERR13802691",
+      "@type": "Dataset",
+      "name": "RNA-seq sequencing run ERR13802691",
+      "identifier": "ERR13802691",
+      "description": "Reads deposited for RNA-seq sequencing run ERR13802691."
+    },
+    {
+      "@id": "https://doi.org/10.17504/protocols.io.6qpvr36n3vmk/v1",
+      "@type": "bioschemas:LabProtocol",
+      "name": "automated MagMAX mirVana protocol"
+    },
+    {
+      "@id": "#extract-ERR13802691",
+      "@type": "bioschemas:BioSample",
+      "name": "RNA extract for library SQPP-6202-V:F5"
+    },
+    {
+      "@id": "#extraction-ERR13802691",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "RNA extraction for SQPP-6202-V:F5",
+      "object": [
+        {
+          "@id": "https://identifiers.org/biosample:SAMEA9143676"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#extract-ERR13802691"
+        }
+      ],
+      "instrument": {
+        "@id": "https://doi.org/10.17504/protocols.io.6qpvr36n3vmk/v1"
+      }
+    },
+    {
+      "@id": "#library-preparation-ERR13802691",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Preparation of library SQPP-6202-V:F5",
+      "object": [
+        {
+          "@id": "#extract-ERR13802691"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#library-SQPP-6202-V:F5"
+        }
+      ]
+    },
+    {
+      "@id": "#sequencing-ERR13802691",
+      "@type": [
+        "CreateAction",
+        "bioschemas:LabProcess"
+      ],
+      "name": "Sequencing of library SQPP-6202-V:F5",
+      "object": [
+        {
+          "@id": "#library-SQPP-6202-V:F5"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802691"
+        }
+      ]
+    },
+    {
+      "@id": "https://identifiers.org/insdc.gca:GCA_964659665.2",
+      "@type": "Dataset",
+      "name": "Lamium purpureum haplotype 1 assembly",
+      "identifier": "GCA_964659665.2"
+    },
+    {
+      "@id": "https://identifiers.org/insdc.gca:GCA_964659645.2",
+      "@type": "Dataset",
+      "name": "Lamium purpureum haplotype 2 assembly",
+      "identifier": "GCA_964659645.2"
+    },
+    {
+      "@id": "#hifi-inputs",
+      "@type": "Collection",
+      "name": "PacBio HiFi inputs to assembly",
+      "hasPart": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800552"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13800553"
+        }
+      ]
+    },
+    {
+      "@id": "#hic-inputs",
+      "@type": "Collection",
+      "name": "Hi-C inputs to phasing and scaffolding",
+      "hasPart": [
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802689"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.sra:ERR13802690"
+        }
+      ]
+    },
+    {
+      "@id": "#nuclear-assembly",
+      "@type": "CreateAction",
+      "name": "Nuclear genome assembly and curation",
+      "object": [
+        {
+          "@id": "#hifi-inputs"
+        },
+        {
+          "@id": "#hic-inputs"
+        }
+      ],
+      "result": [
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659665.2"
+        },
+        {
+          "@id": "https://identifiers.org/insdc.gca:GCA_964659645.2"
+        }
+      ],
+      "description": "PacBio HiFi reads were used for assembly, and Hi-C data for phasing and scaffolding. The manuscript reports Hi-C scaffolding for haplotype 1. The input collections represent the workflow at the level reported in the article."
+    }
+  ]
+}
